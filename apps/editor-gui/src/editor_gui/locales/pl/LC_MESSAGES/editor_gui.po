@@ -1756,6 +1756,15 @@ msgstr "W katalogu"
 msgid "Open Last Project on Startup"
 msgstr "Otwórz ostatni projekt przy uruchomieniu"
 
+msgid "Desktop Shortcut"
+msgstr "Skrót na pulpicie"
+
+msgid "Puts a shortcut to this program on the desktop, as the installer does; unchecked, takes it away."
+msgstr "Umieszcza na pulpicie skrót do tego programu, tak jak robi to instalator; po odznaczeniu usuwa go."
+
+msgid "The desktop shortcut could not be changed: {error}"
+msgstr "Nie udało się zmienić skrótu na pulpicie: {error}"
+
 msgid "When no project is given at the start, opens the project that was open last. A protected project asks for its password, unless --password-file gives it."
 msgstr "Gdy przy uruchomieniu nie podano projektu, otwiera ostatnio otwarty projekt. Chroniony projekt pyta o hasło, chyba że podaje je --password-file."
 

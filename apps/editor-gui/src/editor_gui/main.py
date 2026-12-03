@@ -37,6 +37,7 @@ from sqlalchemy.orm import Session
 from editor_gui import (
     __version__,
     build_info,
+    desktop_shortcut,
     feedback,
     file_dialogs,
     host,
@@ -1479,6 +1480,19 @@ class KnxGuiApp:
         data = load_settings("app")
         data["open_last_project"] = enabled
         save_settings("app", data)
+
+    def _set_desktop_shortcut(self, present: bool) -> None:
+        """Put the desktop shortcut on the desktop or take it away; why it failed is said in a
+        toast (the setting then shows what the desktop has)."""
+        if not desktop_shortcut.available():
+            raise ValueError(
+                "only the portable Windows build offers a desktop shortcut"
+            )
+        try:
+            desktop_shortcut.set_present(present)
+        except OSError as error:
+            self._log.error("desktop shortcut failed", error=str(error))
+            self._flash_toast(S.DESKTOP_SHORTCUT_FAILED.format(error=str(error)))
 
     def _skipped_update_version(self) -> str:
         return str(load_settings("app").get("skipped_update_version", ""))
@@ -7198,6 +7212,16 @@ class KnxGuiApp:
                 get=self._open_last_project_enabled,
                 set=lambda enabled: self._set_open_last_project_enabled(bool(enabled)),
                 hint=lambda: S.SETTING_OPEN_LAST_PROJECT_HINT,
+            ),
+            # The installer makes it as it installs; the portable build offers it here.
+            Setting(
+                "desktop_shortcut",
+                lambda: S.SETTING_DESKTOP_SHORTCUT,
+                "bool",
+                get=desktop_shortcut.exists,
+                set=lambda present: self._set_desktop_shortcut(bool(present)),
+                hint=lambda: S.SETTING_DESKTOP_SHORTCUT_HINT,
+                shown=desktop_shortcut.available,
             ),
             Setting(
                 "export_format",

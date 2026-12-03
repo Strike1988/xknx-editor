@@ -37,7 +37,8 @@ installs for the current user without administrator rights, adds a Start menu en
 the [browser UI](#browser-ui)), a desktop shortcut and the `.xknx` file association (optionally also `.knxproj`, opened as an import), and
 can be removed in Apps & Features. In a virtual
 machine without a graphics driver, select "Software rendering" in the installer. The
-`XKNX-Editor-windows-portable-*.zip` archives run without installation.
+`XKNX-Editor-windows-portable-*.zip` archives run without installation; Settings > General
+puts their desktop shortcut.
 
 On macOS the app is not signed by Apple yet, so the first launch is blocked:
 

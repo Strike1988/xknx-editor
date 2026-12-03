@@ -2083,6 +2083,21 @@ class MenuStrings:
         return _("Open Last Project on Startup")
 
     @property
+    def SETTING_DESKTOP_SHORTCUT(self) -> str:
+        return _("Desktop Shortcut")
+
+    @property
+    def SETTING_DESKTOP_SHORTCUT_HINT(self) -> str:
+        return _(
+            "Puts a shortcut to this program on the desktop, as the installer does; "
+            "unchecked, takes it away."
+        )
+
+    @property
+    def DESKTOP_SHORTCUT_FAILED(self) -> str:
+        return _("The desktop shortcut could not be changed: {error}")
+
+    @property
     def SETTING_OPEN_LAST_PROJECT_HINT(self) -> str:
         return _(
             "When no project is given at the start, opens the project that was open last. "

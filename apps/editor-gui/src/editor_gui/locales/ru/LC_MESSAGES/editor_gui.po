@@ -1756,6 +1756,15 @@ msgstr "В каталоге"
 msgid "Open Last Project on Startup"
 msgstr "Открывать последний проект при запуске"
 
+msgid "Desktop Shortcut"
+msgstr "Ярлык на рабочем столе"
+
+msgid "Puts a shortcut to this program on the desktop, as the installer does; unchecked, takes it away."
+msgstr "Создаёт на рабочем столе ярлык этой программы, как это делает установщик; если флажок снят, удаляет его."
+
+msgid "The desktop shortcut could not be changed: {error}"
+msgstr "Не удалось изменить ярлык на рабочем столе: {error}"
+
 msgid "When no project is given at the start, opens the project that was open last. A protected project asks for its password, unless --password-file gives it."
 msgstr "Если при запуске проект не указан, открывается последний открытый проект. Защищённый проект запрашивает пароль, если его не передаёт --password-file."
 

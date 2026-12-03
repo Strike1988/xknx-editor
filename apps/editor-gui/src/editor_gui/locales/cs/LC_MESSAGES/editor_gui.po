@@ -1756,6 +1756,15 @@ msgstr "V katalogu"
 msgid "Open Last Project on Startup"
 msgstr "Při spuštění otevřít poslední projekt"
 
+msgid "Desktop Shortcut"
+msgstr "Zástupce na ploše"
+
+msgid "Puts a shortcut to this program on the desktop, as the installer does; unchecked, takes it away."
+msgstr "Vytvoří na ploše zástupce tohoto programu, jako to dělá instalátor; po zrušení zaškrtnutí ho odstraní."
+
+msgid "The desktop shortcut could not be changed: {error}"
+msgstr "Zástupce na ploše se nepodařilo změnit: {error}"
+
 msgid "When no project is given at the start, opens the project that was open last. A protected project asks for its password, unless --password-file gives it."
 msgstr "Pokud při spuštění není zadán žádný projekt, otevře naposledy otevřený projekt. Chráněný projekt se zeptá na heslo, pokud ho nezadává --password-file."
 

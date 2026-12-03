@@ -1740,6 +1740,15 @@ msgstr "Nel catalogo"
 msgid "Open Last Project on Startup"
 msgstr "Apri l'ultimo progetto all'avvio"
 
+msgid "Desktop Shortcut"
+msgstr "Collegamento sul desktop"
+
+msgid "Puts a shortcut to this program on the desktop, as the installer does; unchecked, takes it away."
+msgstr "Crea un collegamento a questo programma sul desktop, come fa il programma di installazione; se deselezionato, lo rimuove."
+
+msgid "The desktop shortcut could not be changed: {error}"
+msgstr "Impossibile modificare il collegamento sul desktop: {error}"
+
 msgid "When no project is given at the start, opens the project that was open last. A protected project asks for its password, unless --password-file gives it."
 msgstr "Se all'avvio non viene indicato alcun progetto, apre l'ultimo progetto aperto. Un progetto protetto chiede la password, a meno che non la fornisca --password-file."
 

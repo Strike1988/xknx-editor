@@ -1740,6 +1740,15 @@ msgstr "Luettelossa"
 msgid "Open Last Project on Startup"
 msgstr "Avaa viimeisin projekti käynnistyksessä"
 
+msgid "Desktop Shortcut"
+msgstr "Työpöydän pikakuvake"
+
+msgid "Puts a shortcut to this program on the desktop, as the installer does; unchecked, takes it away."
+msgstr "Lisää tämän ohjelman pikakuvakkeen työpöydälle, kuten asennusohjelma tekee; ilman valintaa se poistetaan."
+
+msgid "The desktop shortcut could not be changed: {error}"
+msgstr "Työpöydän pikakuvaketta ei voitu muuttaa: {error}"
+
 msgid "When no project is given at the start, opens the project that was open last. A protected project asks for its password, unless --password-file gives it."
 msgstr "Kun käynnistyksessä ei anneta projektia, avaa viimeksi avoinna olleen projektin. Suojattu projekti kysyy salasanaansa, ellei --password-file anna sitä."
 

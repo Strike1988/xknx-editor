@@ -1740,6 +1740,15 @@ msgstr "Në katalog"
 msgid "Open Last Project on Startup"
 msgstr "Hap projektin e fundit në nisje"
 
+msgid "Desktop Shortcut"
+msgstr "Shkurtore në desktop"
+
+msgid "Puts a shortcut to this program on the desktop, as the installer does; unchecked, takes it away."
+msgstr "Vendos në desktop një shkurtore për këtë program, siç bën instaluesi; pa shenjë, e heq."
+
+msgid "The desktop shortcut could not be changed: {error}"
+msgstr "Shkurtorja në desktop nuk mund të ndryshohej: {error}"
+
 msgid "When no project is given at the start, opens the project that was open last. A protected project asks for its password, unless --password-file gives it."
 msgstr "Kur në nisje nuk jepet asnjë projekt, hapet projekti që ishte hapur i fundit. Një projekt i mbrojtur kërkon fjalëkalimin e tij, përveç rastit kur fjalëkalimi jepet përmes --password-file."
 

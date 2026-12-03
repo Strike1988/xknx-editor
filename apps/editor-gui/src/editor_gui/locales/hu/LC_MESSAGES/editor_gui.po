@@ -1796,6 +1796,15 @@ msgstr "A katalógusban"
 msgid "Open Last Project on Startup"
 msgstr "Utolsó projekt megnyitása indításkor"
 
+msgid "Desktop Shortcut"
+msgstr "Asztali parancsikon"
+
+msgid "Puts a shortcut to this program on the desktop, as the installer does; unchecked, takes it away."
+msgstr "Parancsikont helyez el ehhez a programhoz az asztalon, ahogy a telepítő is; bejelölés nélkül eltávolítja."
+
+msgid "The desktop shortcut could not be changed: {error}"
+msgstr "Az asztali parancsikont nem sikerült módosítani: {error}"
+
 msgid "When no project is given at the start, opens the project that was open last. A protected project asks for its password, unless --password-file gives it."
 msgstr "Ha indításkor nincs megadva projekt, megnyitja a legutóbb megnyitott projektet. A védett projekt kéri a jelszavát, hacsak a --password-file meg nem adja."
 

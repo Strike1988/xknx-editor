@@ -1797,6 +1797,15 @@ msgstr "In catalogus"
 msgid "Open Last Project on Startup"
 msgstr "Laatste project openen bij opstarten"
 
+msgid "Desktop Shortcut"
+msgstr "Snelkoppeling op het bureaublad"
+
+msgid "Puts a shortcut to this program on the desktop, as the installer does; unchecked, takes it away."
+msgstr "Plaatst een snelkoppeling naar dit programma op het bureaublad, zoals het installatieprogramma doet; uitgevinkt wordt deze verwijderd."
+
+msgid "The desktop shortcut could not be changed: {error}"
+msgstr "De snelkoppeling op het bureaublad kon niet worden gewijzigd: {error}"
+
 msgid "When no project is given at the start, opens the project that was open last. A protected project asks for its password, unless --password-file gives it."
 msgstr "Als bij het opstarten geen project wordt opgegeven, wordt het laatst geopende project geopend. Een beveiligd project vraagt om zijn wachtwoord, tenzij --password-file het opgeeft."
 

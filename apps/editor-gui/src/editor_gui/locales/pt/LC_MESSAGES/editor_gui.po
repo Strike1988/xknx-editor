@@ -1740,6 +1740,15 @@ msgstr "No catálogo"
 msgid "Open Last Project on Startup"
 msgstr "Abrir o último projeto ao iniciar"
 
+msgid "Desktop Shortcut"
+msgstr "Atalho na área de trabalho"
+
+msgid "Puts a shortcut to this program on the desktop, as the installer does; unchecked, takes it away."
+msgstr "Coloca um atalho para este programa na área de trabalho, como faz o instalador; desmarcado, remove-o."
+
+msgid "The desktop shortcut could not be changed: {error}"
+msgstr "Não foi possível alterar o atalho na área de trabalho: {error}"
+
 msgid "When no project is given at the start, opens the project that was open last. A protected project asks for its password, unless --password-file gives it."
 msgstr "Quando nenhum projeto é indicado ao iniciar, abre o último projeto que esteve aberto. Um projeto protegido pede a sua palavra-passe, a menos que --password-file a indique."
 

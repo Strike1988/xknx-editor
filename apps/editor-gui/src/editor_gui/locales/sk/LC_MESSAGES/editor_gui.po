@@ -1828,6 +1828,15 @@ msgstr "V katalógu"
 msgid "Open Last Project on Startup"
 msgstr "Pri spustení otvoriť posledný projekt"
 
+msgid "Desktop Shortcut"
+msgstr "Odkaz na pracovnej ploche"
+
+msgid "Puts a shortcut to this program on the desktop, as the installer does; unchecked, takes it away."
+msgstr "Vytvorí na pracovnej ploche odkaz na tento program, ako to robí inštalátor; po zrušení začiarknutia ho odstráni."
+
+msgid "The desktop shortcut could not be changed: {error}"
+msgstr "Odkaz na pracovnej ploche sa nepodarilo zmeniť: {error}"
+
 msgid "When no project is given at the start, opens the project that was open last. A protected project asks for its password, unless --password-file gives it."
 msgstr "Ak pri spustení nie je zadaný žiadny projekt, otvorí naposledy otvorený projekt. Chránený projekt si vyžiada heslo, ak ho nezadáva --password-file."
 

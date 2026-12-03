@@ -1740,6 +1740,15 @@ msgstr "I kataloget"
 msgid "Open Last Project on Startup"
 msgstr "Åbn seneste projekt ved opstart"
 
+msgid "Desktop Shortcut"
+msgstr "Genvej på skrivebordet"
+
+msgid "Puts a shortcut to this program on the desktop, as the installer does; unchecked, takes it away."
+msgstr "Lægger en genvej til dette program på skrivebordet, som installationsprogrammet gør; uden flueben fjernes den."
+
+msgid "The desktop shortcut could not be changed: {error}"
+msgstr "Genvejen på skrivebordet kunne ikke ændres: {error}"
+
 msgid "When no project is given at the start, opens the project that was open last. A protected project asks for its password, unless --password-file gives it."
 msgstr "Når der ikke angives et projekt ved start, åbnes det projekt, der sidst var åbent. Et beskyttet projekt beder om sin adgangskode, medmindre --password-file angiver den."
 

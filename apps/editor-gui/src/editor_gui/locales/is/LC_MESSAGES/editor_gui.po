@@ -1812,6 +1812,15 @@ msgstr "Í vörulistanum"
 msgid "Open Last Project on Startup"
 msgstr "Opna síðasta verkefni við ræsingu"
 
+msgid "Desktop Shortcut"
+msgstr "Flýtivísun á skjáborði"
+
+msgid "Puts a shortcut to this program on the desktop, as the installer does; unchecked, takes it away."
+msgstr "Setur flýtivísun á þetta forrit á skjáborðið, eins og uppsetningarforritið gerir; án haks er hún fjarlægð."
+
+msgid "The desktop shortcut could not be changed: {error}"
+msgstr "Ekki tókst að breyta flýtivísuninni á skjáborðinu: {error}"
+
 msgid "When no project is given at the start, opens the project that was open last. A protected project asks for its password, unless --password-file gives it."
 msgstr "Þegar ekkert verkefni er gefið við ræsingu er síðasta opna verkefnið opnað. Varið verkefni biður um lykilorð sitt nema --password-file gefi það."
 

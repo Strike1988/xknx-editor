@@ -1724,6 +1724,15 @@ msgstr "カタログ内"
 msgid "Open Last Project on Startup"
 msgstr "起動時に最後のプロジェクトを開く"
 
+msgid "Desktop Shortcut"
+msgstr "デスクトップのショートカット"
+
+msgid "Puts a shortcut to this program on the desktop, as the installer does; unchecked, takes it away."
+msgstr "インストーラーと同様に、このプログラムへのショートカットをデスクトップに作成します。チェックを外すと削除します。"
+
+msgid "The desktop shortcut could not be changed: {error}"
+msgstr "デスクトップのショートカットを変更できませんでした: {error}"
+
 msgid "When no project is given at the start, opens the project that was open last. A protected project asks for its password, unless --password-file gives it."
 msgstr "起動時にプロジェクトが指定されていない場合、最後に開いていたプロジェクトを開きます。保護されたプロジェクトは、--password-file で指定されていない限りパスワードを求めます。"
 
